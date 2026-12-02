@@ -1,16 +1,18 @@
-## Hi there 👋
+# SupritiAI Lab 🧪
 
-<!--
-**SupritiAI/SupritiAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Exploring where AI meets the real world.**
 
-Here are some ideas to get you started:
+I design business ideas powered by **Physical AI** (robots, drones, smart devices)
+and **Virtual AI** (agents, copilots, intelligent software).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 What's in the lab
+- 🤖 **Physical AI**: AI that acts in the real world
+- 💻 **Virtual AI**: AI that lives in software
+- 🔗 **Hybrid**: where both work together
+
+### 🌐 Explore the Ideas Gallery
+👉 [supritiai.github.io](https://supritiai.github.io)
+
+### 🤝 Let's connect
+Open to co-founders, partners and investors.
+[LinkedIn](https://www.linkedin.com/in/supriti-sharma-1542aa42/)
